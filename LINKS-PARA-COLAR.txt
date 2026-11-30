@@ -1,14 +1,1 @@
-5. Link do Frontend - URL da Vercel:
-   [cole aqui o domínio de produção do frontend]
 
-6. Link do GitHub - Frontend:
-   https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO/tree/main/frontend
-
-7. Link do Backend - URL da Vercel:
-   [cole aqui o domínio de produção do backend]
-
-8. Link do GitHub - Backend:
-   https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO/tree/main/backend
-
-9. URL do Banco de Dados - Project URL do Supabase:
-   [cole aqui o Project URL do Supabase]
